@@ -1,0 +1,19 @@
+package com.coforge.dropdown;
+
+import org.openqa.selenium.WebDriver;
+import org.testng.annotations.Test;
+
+import Utilities.Helper;
+
+public class dropdown {
+	public WebDriver driver;
+	
+	@Test
+	public void FBlaunch() throws Exception{
+		driver = Helper.startBrowser("Edge");
+		driver.navigate().to("https://testautomationpractice.blogspot.com/");
+		
+		
+	}
+
+}

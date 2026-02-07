@@ -1,0 +1,55 @@
+// parameterise test using testng  dataprovider
+// user should  use firfox browser
+// use diff data for parameterise  test, pass the String values for username and password 
+// take ss for login and logout
+// use data privider for diff values using https://saucedemo.com
+// push the code to git
+//public class DDT_CSV_CICD {
+//	
+//	
+//
+//}
+
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.testng.annotations.DataProvider;
+import org.testng.annotations.Test;
+
+public class DDT_CSV_CICD {
+	public WebDriver driver;
+	@Test(dataProvider = "saucelabs")
+	public void Broswer(String username, String password) throws Exception{
+		driver = Helper.startBrowser("firefox");
+		driver.get("https://support.saucelabs.com/s/login/?language=en_US");
+		Reusability.capturesScreenshot(driver,"step 1 login to EasyCalculation.com");
+		driver.findElement(By.id("174:0")).sendKeys(username);
+		driver.findElement(By.id("input-5")).sendKeys(password);
+		driver.findElement(By.xpath("//span[@class=' label bBody']")).click();
+		//span[@class=' label bBody']
+		Thread.sleep(5000);
+		Reusability.capturesScreenshot(driver, "step 2. logout of the application");
+		
+		
+		
+	}
+	@DataProvider(name = "saucelabs")
+	public Object[][] passdata(){
+		Object[][] data = new Object[3][2];
+		
+		data[0][0] = "875736343";
+		data[0][1] = "pawanroy";
+		
+		data[1][0] = "3598473024";
+		data[1][1] = "aks";
+		
+		
+		data[2][0] = "473246434";
+		data[2][1] = "pawanaks";
+		return data;
+		
+	}
+	
+
+}
+

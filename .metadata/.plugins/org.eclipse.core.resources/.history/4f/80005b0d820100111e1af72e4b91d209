@@ -1,0 +1,30 @@
+package com.coforge.dropdown;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.Select;
+import org.testng.annotations.Test;
+
+import Utilities.Helper;
+//write a selenium program using webdriver count number of items in list box and print in console;
+public class dropdown {
+	public WebDriver driver;
+	
+	@Test
+	public void FBlaunch() throws Exception{
+		driver = Helper.startBrowser("Edge");
+		driver.navigate().to("https://testautomationpractice.blogspot.com/");
+		
+		WebElement country_dropdown = driver.findElement(By.id("Country"));
+		Select countryList = new  Select(country_dropdown);
+		countryList.selectByIndex(9); // india;
+		Thread.sleep(5000);
+		
+		
+		
+		
+		
+	}
+
+}

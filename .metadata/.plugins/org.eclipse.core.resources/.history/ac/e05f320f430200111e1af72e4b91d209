@@ -1,0 +1,12 @@
+package DragDropExample;
+
+import org.openqa.selenium.WebDriver;
+
+public class Drag_Drop {
+	public static void main(String[] args) {
+		
+		WebDriver driver = new Helper.startBrowser("Edge");
+		driver.findElement(By.id())
+	}
+
+}

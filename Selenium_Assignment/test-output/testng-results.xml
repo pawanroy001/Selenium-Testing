@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-02T13:01:58 IST" name="Default suite" finished-at="2026-02-02T13:02:32 IST" duration-ms="34529">
+    <groups>
+    </groups>
+    <test started-at="2026-02-02T13:01:58 IST" name="Default test" finished-at="2026-02-02T13:02:32 IST" duration-ms="34529">
+      <class name="com.TestBrowsers.BrowsersTesting">
+        <test-method signature="ChromeTest()[pri:0, instance:com.TestBrowsers.BrowsersTesting@36fc695d]" started-at="2026-02-02T13:01:58 IST" name="ChromeTest" finished-at="2026-02-02T13:02:10 IST" duration-ms="12572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ChromeTest -->
+        <test-method signature="EdgeTest()[pri:1, instance:com.TestBrowsers.BrowsersTesting@36fc695d]" started-at="2026-02-02T13:02:10 IST" name="EdgeTest" finished-at="2026-02-02T13:02:14 IST" duration-ms="3524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EdgeTest -->
+        <test-method signature="FirefoxTest()[pri:2, instance:com.TestBrowsers.BrowsersTesting@36fc695d]" started-at="2026-02-02T13:02:14 IST" name="FirefoxTest" finished-at="2026-02-02T13:02:19 IST" duration-ms="5117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FirefoxTest -->
+        <test-method signature="ChromeTest2()[pri:3, instance:com.TestBrowsers.BrowsersTesting@36fc695d]" started-at="2026-02-02T13:02:19 IST" name="ChromeTest2" finished-at="2026-02-02T13:02:27 IST" duration-ms="7935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ChromeTest2 -->
+        <test-method signature="FirefoxTest2()[pri:4, instance:com.TestBrowsers.BrowsersTesting@36fc695d]" started-at="2026-02-02T13:02:27 IST" name="FirefoxTest2" finished-at="2026-02-02T13:02:32 IST" duration-ms="5345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FirefoxTest2 -->
+      </class> <!-- com.TestBrowsers.BrowsersTesting -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

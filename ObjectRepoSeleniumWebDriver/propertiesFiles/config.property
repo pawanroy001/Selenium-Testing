@@ -1,0 +1,15 @@
+chromeDriver = C:\Bootcamp_SeleniumTesting2026\ObjectRepoSeleniumWebDriver\Chrome jars\chromedriver.exe
+
+edgeDriver = C:\Bootcamp_SeleniumTesting2026\ObjectRepoSeleniumWebDriver\edge jars\msedgedriver.exe
+
+firefoxDriver = C:\Bootcamp_SeleniumTesting2026\ObjectRepoSeleniumWebDriver\firefox jars\geckodriver.exe
+
+baseUrl = https://practicetestautomation.com/practice-test-login/
+
+Uname = log_email
+
+psd = log_password
+
+signIn = //input[@name = 'log_sumbit']
+
+ExcelPath = "";

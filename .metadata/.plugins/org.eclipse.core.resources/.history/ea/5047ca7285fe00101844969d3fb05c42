@@ -1,0 +1,29 @@
+package com.coforge.testNG;
+
+public class testNG {
+	
+	@Test
+	public void chromeTest() {
+		ChromeDriver driver = new ChromeDriver();
+		driver.get("https://www.selenium.dev/");
+		driver.manager().window().maximize();
+		driver.quit();
+		
+	}
+	public void firefoxTest() {
+		FirefoxDriver driver = new FirefoxDriver();
+		driver.get("https://www.selenium.dev/");
+		driver.manager().window().maximize();
+		driver.quit();
+		
+	}
+	public void edgeTest() {
+		EdgeDriver driver = new EdgeDriver();
+		driver.get("https://www.selenium.dev/");
+		driver.manager().window().maximize();
+		driver.quit();
+		
+	}
+	
+
+}

@@ -1,0 +1,14 @@
+package Move_Hand_Over;
+
+import org.openqa.selenium.WebDriver;
+
+public class MOuseMovementConcept {
+	
+	public static void main(String[] args) throws InterruptedException {
+		
+		WebDriver driver = Helper.startBrowser("Chrome");
+		
+		
+	}
+
+}

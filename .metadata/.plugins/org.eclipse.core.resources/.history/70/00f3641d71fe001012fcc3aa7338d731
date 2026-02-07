@@ -1,0 +1,21 @@
+/**
+ * 
+ */
+package com.coforge.BroswerDemo;
+
+/**
+ * 
+ */
+public class Chrome_Broswer_Test {
+
+	/**
+	 * @param args
+	 */
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.setProperty("Webdriver.chrome.driver",
+				"C:\\Bootcamp_SeleniumTesting2026\\Selenium_WebDriver\\Broswer Driver jars\\Chrome Browser Jars\\chromedriver.exe");
+
+	}
+
+}

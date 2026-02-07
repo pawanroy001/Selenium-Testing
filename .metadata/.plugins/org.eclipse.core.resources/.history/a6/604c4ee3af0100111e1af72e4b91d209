@@ -1,0 +1,19 @@
+package Move_Hand_Over;
+
+import org.openqa.selenium.WebDriver;
+
+import Utilities.Helper;
+
+public class MOuseMovementConcept {
+	
+	public static void main(String[] args) throws InterruptedException {
+		
+		WebDriver driver = Helper.startBrowser("Chrome");
+		driver.manage().deleteAllCookies();
+		driver.get("https://www.easemytrip.com/");
+		
+		Reusability.capturedScreenshot
+		
+	}
+
+}

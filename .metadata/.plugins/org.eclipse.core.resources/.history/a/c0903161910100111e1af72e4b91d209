@@ -1,0 +1,45 @@
+package Utility;
+
+import java.sql.Driver;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.testng.annotations.Test;
+
+public class multiplesFramesDemoTest {
+	public WebDriver driver;
+	@Test
+	public void Frames() throws Exception{
+		
+		driver = Helper.startBrowser("Chrome");
+		
+		
+		
+		
+		
+		driver.switchTo().frame("EasyCalculation");
+		driver.get("https://www.login.hiox.com/login?referere=easycalculation.com");
+		driver.manage().window().maximize();
+		driver.findElement(By.id("log_email")).sendKeys("8541838252");
+		driver.findElement(By.id("log_password")).sendKeys("pawanroy");
+		driver.findElement(By.xpath("//input[@name = 'log summit']")).click();
+		
+//		Reusability().capturedScreenshot(driver,"2. Launch Appalication");
+		
+		
+		driver.navigate().to("file:///C:/MultipleFrames/IFrames.html");
+		Thread.sleep(5000);
+		driver.navigate().to("file:///C:/MultipleFrames/IFrames.html");
+		
+		driver.switchTo().frame("Swag Labs");
+		driver.navigate().to("https://www.saucedemo.com/");
+		driver.findElement(By.id("User-name")).sendKeys("standard_user");
+		driver.findElement(By.xpath("//input[@id='login-button']")).click();
+		
+//		Reusability.capturesScreenshot(driver,"2.close Applocation");
+		driver.quit();
+		
+		
+	}
+
+}
